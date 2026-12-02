@@ -1,0 +1,11 @@
+ <div class="imgdiv">
+    <img [src]="selectedProduct?.img"/>
+</div>
+<div class="textdiv">
+    <p><span>Article:</span> {{selectedProduct?.description}}</p>
+    <p><span>Rent/Month:</span> {{selectedProduct?.price}}</p>
+    <p><span>Security Deposit:</span>{{selectedProduct?.deposit}}</p>
+    <sub style="color:red;">(If any article is returned before 3 months then
+     security deposit will not be returned)</sub>
+    <button class="btn add"><a [routerLink]="['/cart',selectedProduct?.prodId]">Add to Cart</a></button>
+</div>

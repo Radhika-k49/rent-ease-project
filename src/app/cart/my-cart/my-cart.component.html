@@ -1,0 +1,25 @@
+<div class="heading">
+    My Cart ---
+</div>
+
+
+@for(prod of cart; track prod.prodId)
+{    
+<div class="outerdiv">
+<div class="imgdiv">
+    <img [src]="prod?.img"/>
+</div>
+<div class="text">
+    <p><span>Article:</span> {{prod?.description}}</p>
+    <p><span>Rent/Month:</span> {{prod?.price}}</p>
+    <p><span>Security Deposit:</span>{{prod?.deposit}}</p>
+</div>
+<button (click)="onClickRemove(prod.prodId)" class="button1">
+    Remove
+</button>
+</div>
+}
+
+<button  type="button" class="btn1 button2"><a [routerLink]="''" >Back to Home</a></button>
+<button  type="button" class="btn2 button2"><a routerLink="/pay" >Proceed to Pay</a></button>
+

@@ -1,0 +1,10 @@
+<div>
+<form (ngSubmit)="onSubmit()">
+    <label for="name">Name</label>
+    <input type="text" id="name" name="name" placeholder="Enter your name.." [(ngModel)]="name" required/>
+    <label for="contact">Phone No.</label>
+    <input type="text" id="contact" name="phone" placeholder="Mobile no." [(ngModel)]="contact" required/>
+    <button type="submit">Sign in</button>
+    <button type="button"><a routerLink="../">Cancel</a></button>
+</form>
+</div>

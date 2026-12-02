@@ -1,0 +1,11 @@
+@if(logIn()==='true')
+{
+<app-header/>
+<router-outlet />
+}
+@else
+{
+   <app-header/>
+   <router-outlet />
+   <app-footer/>
+}

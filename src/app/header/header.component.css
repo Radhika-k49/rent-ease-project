@@ -1,0 +1,71 @@
+.outerdiv
+{
+   margin-left:20px;
+   margin-top:15px;
+}
+.text
+{
+    font-size:30px;
+    color:rgb(155, 11, 11);    
+}
+.sub
+{
+    line-height:5px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size:12px;
+}
+input
+{
+    position:relative;
+    left:138px;
+    bottom:30px;
+    height:40px;
+    width:375px;
+}
+a
+{
+    text-decoration:none;
+    position:relative;
+    color:brown;
+}
+.user
+{
+    left:190px;
+    bottom:30px;
+    border:1px solid black;
+    padding:5px;
+    background-color:rgb(246, 243, 243);
+}
+.mycart
+{
+    left:210px;
+    bottom:30px;
+    border:1px solid black;
+    padding:5px;
+    background-color:rgb(246, 243, 243);
+}
+.user:hover,.mycart:hover
+{
+    color:rgb(122, 56, 56);
+    background-color:white;
+
+}
+.contact
+{
+    position:relative;
+    left:230px;
+    bottom:32px;
+    color:black;
+    font-size:20px;
+}
+button
+{
+    position:relative;
+    left:137px;
+    bottom:30px;
+    border:1px solid black;
+    padding:10px;
+    background-color:rgb(246, 243, 243);
+     color:brown;
+     font-size:15px;
+}

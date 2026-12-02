@@ -1,0 +1,17 @@
+<div>
+<form (ngSubmit)="onSubmit()">
+    <label for="name">Name</label>
+    <input type="text" id="name" name="name" placeholder="Enter your name.." [(ngModel)]="name" required/>
+    <label for="contact">Phone No.</label>
+    <input type="text" id="contact" name="phone" placeholder="Mobile no." [(ngModel)]="contact" required/>
+    <label for="location">Your Location</label>
+     <select id="location" name="location" placeholder="eg.Delhi" [(ngModel)]="city" required>
+         <option value="delhi">Delhi</option>
+         <option value="noida">Noida</option>
+         <option value="gurugram">Gurugram</option>
+     </select>
+    <button type="submit">Sign up</button>
+    <button type="button"><a routerLink="../">Cancel</a></button>
+</form>
+</div>
+

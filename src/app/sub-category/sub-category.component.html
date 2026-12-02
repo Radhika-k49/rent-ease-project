@@ -1,0 +1,11 @@
+@for(prod of products; track prod.prodId )
+{ 
+    <div class="outerdiv">
+            <a [routerLink]="['/furniture',prod.prodId]"><img [src]="prod.img"/></a>
+         <div>
+               <p>{{prod.description}}</p>
+               <button class="price btn">{{prod.price}}</button>
+               <button class="btn add"><a [routerLink]="['/cart',prod.prodId]">Add to Cart</a></button>
+         </div>
+    </div>
+}

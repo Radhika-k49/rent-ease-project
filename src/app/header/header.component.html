@@ -1,0 +1,11 @@
+<div class="outerdiv">
+    <span class="text">RentEase</span>
+    <div class="sub">Get things easily</div>
+    <input type="search" name="search" placeholder="Search" [(ngModel)]="search"/>
+        <button (click)="getSearchValue()">Search</button>
+        <a routerLink="/sign-in" [queryParams]="{ logIn:'true'}" class="user">Sign in</a>
+        <a routerLink="/sign-up" class="user" style="margin-left:20px;">Sign up</a>
+        <a routerLink="/my-cart" class="mycart">My Cart</a>      
+    <span class="contact">Contact:9846282190</span>                    
+</div>
+
